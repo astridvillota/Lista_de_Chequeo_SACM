@@ -1,0 +1,6 @@
+LISTA DE CHEQUEO - GA7-220501096-AA4-EV03
+
+1. El diseño Frontend cumple con los prototipos realizados - ✅
+2. Entrega todos los archivos del proyecto y enlace de repositorio - ✅
+3. La navegación del frontend entregado funciona correctamente - ✅
+4. Cumple con los requisitos especificados inicialmente - ✅
